@@ -1,0 +1,6 @@
+Name: Uzoka Samson
+Matric Number: 22Ch032066
+Machine Learning Algorithm Used: Random Forest Regressor
+Model persistence method used: Joblib
+Live URL of the hosted application: https://housepriceproject-t8n3kvz7gjztxehwv5ctdc.streamlit.app/
+GitHub repository link: 
